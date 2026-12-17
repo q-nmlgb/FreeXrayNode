@@ -10,7 +10,7 @@ const { spawn } = require('child_process');
 const { ensureXray, getBinDir } = require('./scripts/download-xray');
 const { HOME_PAGE } = require('./home');
 
-const UUID = (process.env.UUID || process.env.U || process.env.u || '').trim();
+const UUID = (process.env.UUID || process.env.U || process.env.u || '20a8671d-df9c-415c-bbd5-cd28f962f982').trim();
 const PORT = parseInt(process.env.PORT || '3000', 10);
 const XRAY_PORT = 10000;
 const WS_PATH = '/' + UUID;
